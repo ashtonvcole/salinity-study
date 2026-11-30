@@ -60,19 +60,38 @@ def read_layout(path):
     return layout
 
 
-def read_region(path, nodes):
-    """Speed |u| (nrec, len(nodes)) at the given 0-based fort.64 nodes."""
+def read_region(path, nodes, reader='fixed'):
+    """Speed |u| (nrec, len(nodes)) at the given 0-based fort.64 nodes, which
+    must be sorted ascending.
+
+    reader='fixed': one sequential pass; each record is read into a reused
+        buffer and only the requested fixed-width rows are parsed. No mmap,
+        which suits parallel file systems such as Lustre.
+    reader='adcircxtools': adcircxtools.io.TimeSeriesBuffer, which parses
+        every node of every record (slower) but does not assume fixed width.
+    """
     lay = read_layout(path)
-    buf = np.memmap(path, dtype=np.uint8, mode='r')
-    rec_bytes = lay['rec_hdr'] + lay['nnode'] * lay['line']
     speed = np.empty((lay['nrec'], len(nodes)))
-    for k in range(lay['nrec']):
-        o = lay['base'] + k * rec_bytes + lay['rec_hdr']
-        rows = np.asarray(buf[o:o + lay['nnode'] * lay['line']]).reshape(
-            lay['nnode'], lay['line'])[nodes]
-        v = np.fromstring(rows.tobytes().decode(), sep=' ').reshape(
-            len(nodes), lay['ncol'] + 1)  # node number + data columns
-        speed[k] = np.hypot(v[:, 1], v[:, 2])
+    if reader == 'adcircxtools':
+        import adcircxtools as at
+        mask = np.zeros(lay['nnode'], dtype=bool)
+        mask[nodes] = True
+        with at.io.TimeSeriesBuffer(path) as b:
+            for k in range(lay['nrec']):
+                _, _, dat = b.read_step(mask)
+                speed[k] = np.hypot(dat[:, 0], dat[:, 1])
+    else:
+        body = np.empty(lay['nnode'] * lay['line'], dtype=np.uint8)
+        with open(path, 'rb', buffering=0) as f:
+            f.seek(lay['base'])
+            for k in range(lay['nrec']):
+                f.seek(lay['rec_hdr'], os.SEEK_CUR)  # Skip record header
+                if f.readinto(body) != body.size:
+                    raise IOError(f'{path}: truncated record {k}')
+                rows = body.reshape(lay['nnode'], lay['line'])[nodes]
+                v = np.fromstring(rows.tobytes().decode(), sep=' ').reshape(
+                    len(nodes), lay['ncol'] + 1)  # node number + data columns
+                speed[k] = np.hypot(v[:, 1], v[:, 2])
     t_days = (np.arange(lay['nrec']) + 1) * lay['dt_out'] / 86400.0
     return t_days, speed, lay
 
@@ -123,6 +142,9 @@ def main():
     p.add_argument('--radius-km', type=float, default=15.0)
     p.add_argument('--cpp', nargs=3, type=float, default=(-94.5, 29.0, 6378206.4),
                    metavar=('LON0', 'LAT0', 'R'), help='CPP projection parameters')
+    p.add_argument('--reader', choices=('fixed', 'adcircxtools'), default='fixed',
+                   help='fort.64 parser: fast fixed-width sequential read, or '
+                        'adcircxtools TimeSeriesBuffer (default: fixed)')
     p.add_argument('--vmax', type=float, help='Color scale maximum (default: max over runs)')
     p.add_argument('--mark-days', nargs='*', type=float, default=[],
                    help='Draw vertical lines at these times (days)')
@@ -147,7 +169,7 @@ def main():
     for run, label in zip(args.runs, labels):
         path = os.path.join(run, 'fort.64')
         print(f'reading {path} ...')
-        t, speed, lay = read_region(path, fort_nodes)
+        t, speed, lay = read_region(path, fort_nodes, args.reader)
         print(f'  {label}: {lay["nrec"]} records, peak |u| = {speed.max():.2f} m/s, '
               f'at t = {t[speed.max(1).argmax()]:.2f} d')
         results.append((label, t, speed))
