@@ -24,6 +24,7 @@ value = 1.0
 [physics]
 velocity-scale = 1.0
 diffusivity = 0.0
+v-max = 10.0 # Cap at 10 m/s to remove instabilities
 
 [time-stepping]
 t-final = 777000.0 # instead of 777600.0, due to NOUTGV=3000
