@@ -17,7 +17,7 @@ plimit = 10           ! integer timestep counter for p_enrichment
 k = 1                 ! pflag=2 tolerance:log((k*p)**(-L*2))-ks
 ks = 0.5
 L = 2
-nelem = 3832707         ! Number of total elements in mesh
+nelem = 6675517         ! Number of total elements in mesh
 
 ! flux option
 fluxtype = 2          ! 1=Roe, 2=LLF, 3=HLLC, 4=NCP
@@ -53,7 +53,7 @@ uniform_dif = 2.5e-6
 tune_by_hand = 0
 
 ! precipitation options
-rainfall = 2         ! OWI fort.27 / fort.425
+rainfall = 0         ! No OWI fort.27 / fort.425
 rtiminc = 3600.0     ! snapshot interval (s)
 rexneg = 0           ! 0 = keep negative values (sink); see owi_rain docs
 rusemmhr = 0         ! 0 = file values are already in m/s
