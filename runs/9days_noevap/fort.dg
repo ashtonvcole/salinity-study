@@ -54,7 +54,7 @@ tune_by_hand = 0
 
 ! precipitation options
 rainfall = 0         ! No OWI fort.27 / fort.425
-rtiminc = 86400.0    ! snapshot interval (s)
+rtiminc = 3600.0     ! snapshot interval (s)
 rexneg = 0           ! 0 = keep negative values (sink); see owi_rain docs
 rusemmhr = 0         ! 0 = file values are already in m/s
 
