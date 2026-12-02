@@ -6,7 +6,7 @@
 #SBATCH -p gh
 #SBATCH -N 16
 #SBATCH --tasks-per-node 1
-#SBATCH -t 3:00:00
+#SBATCH -t 8:00:00
 #SBATCH --mail-user=ashtonvcole@utexas.edu
 #SBATCH --mail-type=all
 date>run.timing
