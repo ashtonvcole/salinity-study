@@ -62,6 +62,6 @@ PARAMETERS FOR OVERALL PLOT(S):
 JPG                                                ! Available Raster and Vector file format(s): PNG, JPG, BMP, TIFF, EPS, PDF, PS.
 0,75,2,20050828120000                              ! Flag for Google KMZ file, transparency (0-100) of images, number of layers, and time stamp of first record in 63 file for animation.
 0,0                                                ! Flag for georeferencing: (0 to ignore, 1 for images, 2 for zipped images), and lowermost layer (or 0 to optimize).
-1                                                  ! Number of records for which to produce images (or 0 for all).
-192                                                ! List of records (ignored if the number of records is 0).
+3                                                  ! Number of records for which to produce images (or 0 for all).
+1 2 192                                            ! List of records (ignored if the number of records is 0).
 
