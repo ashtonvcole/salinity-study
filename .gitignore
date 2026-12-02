@@ -28,8 +28,6 @@ __pycache__
 *.80
 *.99
 metis_graph.txt
-run.timing
-post.timing
 Temp/
 gmt.conf
 PE*
