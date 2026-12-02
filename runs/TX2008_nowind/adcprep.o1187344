@@ -1,0 +1,655 @@
+  *****************************************
+  ADCPREP Fortran90  Version 1.8  5/18/2004
+  Parallel version of ADCIRC Pre-processor 
+  *****************************************
+  
+ Input number of processors for parallel ADCIRC run:
+ prepare for coldstart/hotstart type 1/hotstart type 2 
+ ( prep / hotprep1 / hotprep2 )
+ Enter the name of the ADCIRC UNIT 14 (Grid) file:
+ File fort.14                                                     
+ WAS FOUND!  Opening & Processing file
+
+ Enter the name of ADCIRC UNIT 15 (Run Info) file:
+ File fort.15                                                     
+ WAS FOUND!  Opening & Processing file
+
+ *****************************************************
+ *   Based on input and information extracted from   *
+ *   the ADCIRC UNIT 14 and 15 (grid and horiz run   *
+ *   info) files the following paramter values will  *
+ *   be set:                                         *
+ *                                                   *
+ *       MNPROC =    16                             *
+ *       MNE =  6675517      MNP =  3352598          *
+ *       MNEI =      10                               *
+ *       MNOPE =      1      MNETA =    292          *
+ *       MNBOU =    153      MNVEL =  29810          *
+ *       MNTIF =      8      MNBFR =      8          *
+ *       MNSTAE =   588      MNSTAV =   588          *
+ *       MNSTAC =     1      MNSTAM =     1          *
+ *       MNWP =       1                               *
+ *       MNWLAT =     1      MNWLON =     1          *
+ *       MNHARF =     1      MNFFR =      1          *
+ *                                                   *
+ *   Also, NO wind forcing will be used,             *
+ *   means and variance calculation will NOT be made,*
+ *   the GWCE matrix will be left in consistent form *
+ *   the model will be set up for a 2DDI run,        *
+ *   and an iterative solver will be used            *
+ *****************************************************
+
+ Global Grid file read successfully
+Elevation recording station      17 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     1.942924336554489     
+  
+Elevation recording station      20 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2384503002222470E-005
+  
+Elevation recording station      40 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1165790986981577E-005
+  
+Elevation recording station      41 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0301989262058405E-005
+  
+Elevation recording station      50 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.5196630293702876E-005
+  
+Elevation recording station      77 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1215174601465769E-005
+  
+Elevation recording station      79 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2290587956363146E-005
+  
+Elevation recording station     103 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.3833862474359900E-005
+  
+Elevation recording station     115 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    0.2176653724717782     
+  
+Elevation recording station     116 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    0.8183129567090695     
+  
+Elevation recording station     118 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    0.5983113337914909     
+  
+Elevation recording station     140 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.3415871926426464E-005
+  
+Elevation recording station     142 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2980317912989148E-005
+  
+Elevation recording station     144 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0301989262058405E-005
+  
+Elevation recording station     145 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.5196630293702876E-005
+  
+Elevation recording station     160 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.8249646834247688E-005
+  
+Elevation recording station     162 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0958638820258737E-005
+  
+Elevation recording station     163 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1165790986981577E-005
+  
+Elevation recording station     190 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     3.373858602073254     
+  
+Elevation recording station     191 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     2.820931874459846     
+  
+Elevation recording station     193 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     1.671884907683507     
+  
+Elevation recording station     195 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     1.530347239864805     
+  
+Elevation recording station     214 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0311798921575084E-005
+  
+Elevation recording station     250 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0311798921575084E-005
+  
+Elevation recording station     253 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.5252804237291242E-005
+  
+Elevation recording station     256 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1268399229219858E-005
+  
+Elevation recording station     258 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1243757612309174E-005
+  
+Elevation recording station     262 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0919701141568748E-005
+  
+Elevation recording station     264 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1578452337082889E-005
+  
+Elevation recording station     265 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2288210877921174E-005
+  
+Elevation recording station     266 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1578452337082889E-005
+  
+Elevation recording station     273 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.6594656373007521E-005
+  
+Elevation recording station     274 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.6716791855620548E-005
+  
+Elevation recording station     288 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.7410586666358693E-005
+  
+Elevation recording station     289 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.7410586666358693E-005
+  
+Elevation recording station     290 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0829475430155164E-005
+  
+Elevation recording station     291 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0829475430155164E-005
+  
+Elevation recording station     292 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2901040946999032E-005
+  
+Elevation recording station     293 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2901040946999032E-005
+  
+Elevation recording station     325 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2863069741384221E-005
+  
+Elevation recording station     351 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.4190317598759403E-005
+  
+Elevation recording station     357 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     10.83412441383958     
+  
+Elevation recording station     358 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0476429934754460E-005
+  
+Elevation recording station     359 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0476429934562220E-005
+  
+Elevation recording station     530 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1804389120290601E-005
+  
+Elevation recording station     538 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.4325257801249216E-005
+  
+Velocity recording station       17 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     1.942924336554489     
+  
+Velocity recording station       20 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2384503002222470E-005
+  
+Velocity recording station       40 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1165790986981577E-005
+  
+Velocity recording station       41 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0301989262058405E-005
+  
+Velocity recording station       50 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.5196630293702876E-005
+  
+Velocity recording station       77 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1215174601465769E-005
+  
+Velocity recording station       79 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2290587956363146E-005
+  
+Velocity recording station      103 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.3833862474359900E-005
+  
+Velocity recording station      115 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    0.2176653724717782     
+  
+Velocity recording station      116 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    0.8183129567090695     
+  
+Velocity recording station      118 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    0.5983113337914909     
+  
+Velocity recording station      140 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.3415871926426464E-005
+  
+Velocity recording station      142 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2980317912989148E-005
+  
+Velocity recording station      144 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0301989262058405E-005
+  
+Velocity recording station      145 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.5196630293702876E-005
+  
+Velocity recording station      160 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.8249646834247688E-005
+  
+Velocity recording station      162 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0958638820258737E-005
+  
+Velocity recording station      163 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1165790986981577E-005
+  
+Velocity recording station      190 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     3.373858602073254     
+  
+Velocity recording station      191 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     2.820931874459846     
+  
+Velocity recording station      193 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     1.671884907683507     
+  
+Velocity recording station      195 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     1.530347239864805     
+  
+Velocity recording station      214 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0311798921575084E-005
+  
+Velocity recording station      250 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0311798921575084E-005
+  
+Velocity recording station      253 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.5252804237291242E-005
+  
+Velocity recording station      256 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1268399229219858E-005
+  
+Velocity recording station      258 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1243757612309174E-005
+  
+Velocity recording station      262 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0919701141568748E-005
+  
+Velocity recording station      264 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1578452337082889E-005
+  
+Velocity recording station      265 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2288210877921174E-005
+  
+Velocity recording station      266 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1578452337082889E-005
+  
+Velocity recording station      273 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.6594656373007521E-005
+  
+Velocity recording station      274 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.6716791855620548E-005
+  
+Velocity recording station      288 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.7410586666358693E-005
+  
+Velocity recording station      289 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.7410586666358693E-005
+  
+Velocity recording station      290 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0829475430155164E-005
+  
+Velocity recording station      291 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0829475430155164E-005
+  
+Velocity recording station      292 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2901040946999032E-005
+  
+Velocity recording station      293 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2901040946999032E-005
+  
+Velocity recording station      325 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.2863069741384221E-005
+  
+Velocity recording station      351 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.4190317598759403E-005
+  
+Velocity recording station      357 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is     10.83412441383958     
+  
+Velocity recording station      358 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0476429934754460E-005
+  
+Velocity recording station      359 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.0476429934562220E-005
+  
+Velocity recording station      530 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.1804389120290601E-005
+  
+Velocity recording station      538 does not lie in the grid.
+ Please check the coordinates.
+ The program will estimate nearest element.
+ WARNING. Proximity index is    1.4325257801249216E-005
+  
+ NHSTAR does not have an allowable value
+ Program will override and reset NHSTAR=0 
+  
+ memory currently allocated =            28  bytes
+ memory high water mark     =            56  bytes
+  
+ Global Input file read successfully
+ This model has          3366  weir node pairs
+ edge count =      10031588
+ 
+ Grid Partition Data
+ METIS 4.0 will require approximately    1125218264  bytes
+ Total Edges Cut =        207624
+  
+ METIS has partitioned nodes
+  
+ Determine the parameters MNPP and MNEP
+  Setting MNPP =        213371
+  Setting MNEP =        421791
+ Allocate arrays dimensioned by MNPP and MNEP
+  
+ Decomposition of grid begins
+ Decomposition Data
+ DOMAIN  RES_NODES  GHOST_NODES  TOT_NODES  ELEMENTS
+ ------  ---------  -----------  ---------  --------
+ GLOBAL                           3352598    6675517
+ PE0000    213070        301       213371     415537
+ PE0001    210269        753       211022     416092
+ PE0002    209248        833       210081     417457
+ PE0003    210396       1529       211925     420048
+ PE0004    208074       1632       209706     416830
+ PE0005    209959       1456       211415     420948
+ PE0006    209837       1024       210861     417826
+ PE0007    208314        772       209086     416916
+ PE0008    209029       1069       210098     418666
+ PE0009    210386       1592       211978     421791
+ PE0010    209625        592       210217     417570
+ PE0011    208531       1037       209568     417826
+ PE0012    208201       1968       210169     417996
+ PE0013    209374        692       210066     419041
+ PE0014    209323       1053       210376     419425
+ PE0015    208962       1149       210111     418966
+ Decomposition successful
+ Writing Message-Passing Info Files for each PE
+  
+ Communication Data
+ DOMAIN  COMM_PE  %(SURF/VOL)
+ ------  -------  -----------
+ PE0000        1      0.14
+ PE0001        2      0.36
+ PE0002        2      0.40
+ PE0003        6      0.73
+ PE0004        5      0.78
+ PE0005        4      0.69
+ PE0006        3      0.49
+ PE0007        3      0.37
+ PE0008        3      0.51
+ PE0009        6      0.76
+ PE0010        2      0.28
+ PE0011        4      0.50
+ PE0012        6      0.95
+ PE0013        2      0.33
+ PE0014        3      0.50
+ PE0015        2      0.55
+ Writing DG Message-Passing Info Files for each PE
+  
+ Communication Data (DG)
+ DOMAIN  COMM_PE  %(SHARD_EL/ALL)
+ ------  -------  ---------------
+ PE0000        1       0.14
+ PE0001        2       0.36
+ PE0002        2       0.40
+ PE0003        6       0.72
+ PE0004        5       0.78
+ PE0005        4       0.69
+ PE0006        3       0.49
+ PE0007        3       0.37
+ PE0008        3       0.51
+ PE0009        6       0.75
+ PE0010        2       0.28
+ PE0011        4       0.49
+ PE0012        6       0.94
+ PE0013        2       0.33
+ PE0014        3       0.50
+ PE0015        2       0.55
+ Writing Local UNIT 14 (Grid) File and
+ fort.hb (Hard Bottom) File for each PE
+  
+ Boundary Node Decomposition Data
+ DOMAIN      NOPE    NETA    NBOU  NVEL    NWEIR
+ GLOBAL       1     292     153   29809    3366
+ PE0000       1     292      73   10830       0
+ PE0001       0       0      53    5356       0
+ PE0002       0       0       2    1874     626
+ PE0003       0       0       8    2296       0
+ PE0004       0       0       3     952     476
+ PE0005       0       0       2     428      92
+ PE0006       0       0      12    2884    1312
+ PE0007       0       0       1     484       0
+ PE0008       0       0       2     497      91
+ PE0009       0       0       3     615     150
+ PE0010       0       0       5    2280     652
+ PE0011       0       0       1     273       0
+ PE0012       0       0       1     376       0
+ PE0013       0       0       1     399       0
+ PE0014       0       0       1     274       0
+ PE0015       0       0       1     107       0
+ Writing Local UNIT 15 (Run Info) File for each PE
+  
+ Station Data
+ DOMAIN      NSTAE   NSTAV    NSTAC    NSTAM
+ GLOBAL     588     588       0       0
+ PE0000       0       0       0       0
+ PE0001      26      26       0       0
+ PE0002       8       8       0       0
+ PE0003      17      17       0       0
+ PE0004     104     104       0       0
+ PE0005      64      64       0       0
+ PE0006      29      29       0       0
+ PE0007     270     270       0       0
+ PE0008      10      10       0       0
+ PE0009      14      14       0       0
+ PE0010       8       8       0       0
+ PE0011       9       9       0       0
+ PE0012      12      12       0       0
+ PE0013       7       7       0       0
+ PE0014       5       5       0       0
+ PE0015       5       5       0       0
+
+Type 'skip' to bypass preprocessing or
+Enter the name of the nodal attributes              
+file (unit  13): 
+File fort.13
+ WAS FOUND!  Opening & Processing file.
+
+     Finished processing  sea_surface_height_above_geoid                                                 
+     Finished processing  primitive_weighting_in_continuity_equation                                     
+     Finished processing  average_horizontal_eddy_viscosity_in_sea_water_wrt_depth                       
+     Finished processing  mannings_n_at_sea_floor                                                        
+     Finished processing  surface_submergence_state                                                      
+     Finished processing  surface_canopy_coefficient                                                     
+     Finished processing  surface_directional_effective_roughness_length                                 
+  
+ memory currently allocated =             0  bytes
+ memory high water mark     =          1820  bytes
+  
+ Number of flow nodes is:             0
+ 
+ Writing domain-decomposition file for post-processor
+ 
+ Writing fort.dg file for each PE
+ 
+ Finished pre-processing input files
