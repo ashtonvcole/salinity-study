@@ -38,6 +38,7 @@ dgswem
 *_interp
 *.npy
 *.mp4
+*.eps
 *.tar.gz
 
 # Symbolic links
@@ -48,3 +49,4 @@ plots/mesh/TopoBlueGreen.txt
 plots/9days_evap/RdBu.pal
 plots/9days_evap_noevap_diff/RdBu.pal
 plots/9days_noevap/RdBu.pal
+plots/TX2008_wind_short/RdBu.pal
