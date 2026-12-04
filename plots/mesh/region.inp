@@ -55,8 +55,8 @@ PARAMETERS FOR OVERALL PLOT(S):
 0,SatelliteImages.txt                              ! Background images: 0 to ignore, 1 to plot geo-referenced images from a list in an external file.
 8.00                                               ! Width (inches) of plot.
 0.25                                               ! Distance (inches) between edge of plot and contour scale, vector scale, time bar, plot label, etc.
-10.0                                               ! Alternate black and white boxes on the border at every xth degree.
-10.0                                               ! Annotate on the border at every xth degree.
+1.0                                                ! Alternate black and white boxes on the border at every xth degree.
+1.0                                                ! Annotate on the border at every xth degree.
 1                                                  ! Image trim flag: 0 to ignore, 1 to trim image close to plot.
 600                                                ! Resolution (dpi) of images.
 JPG                                                ! Available Raster and Vector file format(s): PNG, JPG, BMP, TIFF, EPS, PDF, PS.
