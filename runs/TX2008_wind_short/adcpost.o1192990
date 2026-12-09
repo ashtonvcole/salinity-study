@@ -1,0 +1,63 @@
+ initializing post-processor
+  ***********************************
+  ADCPOST version 1.1  (5/04/99)
+  Parallel ADCIRC Post-processor
+  ***********************************
+  
+  Select operation 
+  
+  post      = Globalize output files
+  compare   = Compare outputs in two directories
+  diffmerge = Merge Difference of outputs in two directori                                                            es
+  quit      = Exit program
+ Post-Processing Unit 55
+ No Local unit 55 files found
+ Post-Processing Unit 61
+ Post-Processing Unit 62
+ Post-Processing Unit 63
+ locname PE0000/maxele.63
+ locname PE0001/maxele.63
+ locname PE0002/maxele.63
+ locname PE0003/maxele.63
+ locname PE0004/maxele.63
+ locname PE0005/maxele.63
+ locname PE0006/maxele.63
+ locname PE0007/maxele.63
+ locname PE0008/maxele.63
+ locname PE0009/maxele.63
+ locname PE0010/maxele.63
+ locname PE0011/maxele.63
+ locname PE0012/maxele.63
+ locname PE0013/maxele.63
+ locname PE0014/maxele.63
+ locname PE0015/maxele.63
+            1       213371       213371
+            2       211022       213371
+            3       210081       213371
+            4       211925       213371
+            5       209706       213371
+            6       211415       213371
+            7       210861       213371
+            8       209086       213371
+            9       210098       213371
+           10       211978       213371
+           11       210217       213371
+           12       209568       213371
+           13       210169       213371
+           14       210066       213371
+           15       210376       213371
+           16       210111       213371
+ Post-Processing Unit 64
+ Post-Processing Unit 74
+ Post-Processing Unit 99
+ No Local fort.99 files found
+ locname PE0000/maxele.99
+ No Local maxele.99 files found
+ Do you want to Post-Process hotstart files? ( Y/N )
+  
+  Select operation 
+  
+  post      = Globalize output files
+  compare   = Compare outputs in two directories
+  diffmerge = Merge Difference of outputs in two directori                                                            es
+  quit      = Exit program
