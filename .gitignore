@@ -40,6 +40,7 @@ dgswem
 *.mp4
 *.eps
 *.tar.gz
+anim
 
 # Symbolic links
 plots/mesh/Default2.pal
