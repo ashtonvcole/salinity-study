@@ -51,3 +51,4 @@ plots/9days_evap/RdBu.pal
 plots/9days_evap_noevap_diff/RdBu.pal
 plots/9days_noevap/RdBu.pal
 plots/TX2008_wind_short/RdBu.pal
+scripts/meshing_120m_cut/rivers.json
