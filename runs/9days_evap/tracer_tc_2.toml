@@ -17,7 +17,7 @@ cpp-lon = -94.5
 cpp-lat = 29.0
 
 [initial-condition]
-variable = "c"
+variable = "iota"
 type = "bp"
 name = "iota"
 
