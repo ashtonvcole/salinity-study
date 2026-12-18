@@ -1,4 +1,4 @@
-16
+8
 prep
 fort.14
 fort.15
